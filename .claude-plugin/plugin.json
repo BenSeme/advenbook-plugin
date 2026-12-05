@@ -1,8 +1,8 @@
 {
   "name": "advenbook",
   "displayName": "AdvenBook",
-  "version": "1.1.0",
-  "description": "Turn your hikes, treks, trail runs, races and bike trips into a printed photo book, with a map of each route, elevation profiles, stats, your photos and your stories. Works with Strava, GPX files or a simple list.",
+  "version": "1.2.0",
+  "description": "Turn your hikes, treks, trail runs, races and bike trips into a printed photo book, with a map of each route, elevation profiles, stats, your photos and your stories. Works with Strava, Komoot, GPX files or a simple list. You can change the book and follow the order from the chat.",
   "author": {
     "name": "AdvenBook",
     "email": "contact@advenbook.com",
