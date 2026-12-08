@@ -13,7 +13,7 @@ If it isn't clear, ask. Most books are one trip (Tour du Mont-Blanc, GR20, a Cam
 
 ## 2. Get the outings
 
-Strava gives the best result, because the maps and photos come in on their own. Call `connect_strava` and give the user the link. When they say they are connected, call `list_strava_activities` with the `connection_id` and help them choose (races are marked `is_race`). Keep the title, date, distance, elevation and duration exactly as Strava gives them unless the user asks for a change. Then call `get_my_books`: if they already have a draft, ask in one sentence whether to add to it (`add_to_adventure_book`) or start a new book.
+Strava gives the best result, because the maps and photos come in on their own. Call `connect_strava` and give the user the link: on advenbook.com, they connect Strava and pick their outings directly on the site, which creates their book without exposing Strava data to the AI. When they say they are done, call `get_my_books` to find the book in their account (or ask in one sentence whether to add to an existing draft with `add_to_adventure_book` or start a new book).
 
 If another Strava connector is already in the conversation, list the activities with their polyline and pass each polyline unchanged as `gps_polyline`, with the activity id as `strava_activity_id`.
 
@@ -28,7 +28,7 @@ Never invent a distance, time, ranking, date or place. Ask, or leave the field e
 
 ## 3. Photos and texts: ask once
 
-In one short message, ask for photos (public https links, otherwise they add them on the book link) and a few words about each outing: who was there, a moment they remember, the weather, how they felt. Then write each text yourself: 2 to 4 sentences, first person, in the user's language, using only what they told you. If an outing already has a text on Strava, AdvenBook uses it as is: don't ask about it and don't rewrite it. For a race, put the official result in `race_result` and suggest a photo of the bib.
+In one short message, ask for photos (public https links, otherwise they add them on the book link) and a few words about each outing: who was there, a moment they remember, the weather, how they felt. Then write each text yourself: 2 to 4 sentences, first person, in the user's language, using only what they told you. For Strava outings, AdvenBook keeps your Strava descriptions, stats and photos directly on the site without sending them to the AI. For a race, put the official result in `race_result` and suggest a photo of the bib.
 
 If they have nothing more to give, create the book with what you have.
 

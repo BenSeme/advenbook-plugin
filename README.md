@@ -23,9 +23,9 @@ Claude asks where your outings are (Strava, Komoot, GPX files, or a list you typ
 - `skills/create-adventure-book/SKILL.md`: the steps Claude follows to make a good book.
 - `.mcp.json`: the address of the AdvenBook connector, `https://www.advenbook.com/api/mcp`. It needs no key.
 
-The connector has 15 tools.
+The connector has 14 tools.
 
-To find the outings: `connect_strava` gives you a link to connect Strava, then `list_strava_activities` lists your activities. `get_my_books` shows the books already in your account. `import_komoot` reads a public Komoot outing, collection or profile. `import_gpx` reads GPX files from any watch or app. `add_photos_to_activity` adds photos from public links.
+To find the outings: `connect_strava` gives you a link to advenbook.com where you connect Strava and pick your outings directly on the site, then `get_my_books` finds the book in your account. `import_komoot` reads a public Komoot outing, collection or profile. `import_gpx` reads GPX files from any watch or app. `add_photos_to_activity` adds photos from public links.
 
 To make the book: `get_book_price` gives the prices, `create_adventure_book` creates the book and `add_to_adventure_book` adds outings to a draft already in your account.
 
